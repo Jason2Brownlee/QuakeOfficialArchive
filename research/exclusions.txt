@@ -5,6 +5,8 @@ http://reality.sgi.com/rae/quake/idfiles/qwded104.exe
 http://reality.sgi.com/rae_aw/quake/idfiles/qwded104.exe
 
 # steve.zip
+http://cd.textfiles.com/cica/cica9404/WIN3/FONTS/STEVE.ZIP
+http://cd.textfiles.com/cica/cica9405/WIN3/FONTS/STEVE.ZIP
 http://dukeworld.duke4.net/2001-current/unsorted/other/Duke%20Nukem%203D/Maps/Single%20Player/1997/Maps/Steve.zip
 http://ftp.sunet.se/idgames2/planetquake/thehuge/steve.zip
 http://ftp.sunet.se/planetquake/thehuge/steve.zip
@@ -36,6 +38,7 @@ https://www.quaddicted.com/files/idgames2/demos/contest/skillz/steve.zip
 https://www.quaddicted.com/files/idgames2/planetquake/thehuge/steve.zip
 https://www.quaddicted.com/files/mirrors/ftp.planetquake
 https://www.quaddicted.com/files/mirrors/ftp.planetquake.com/thehuge/steve.zip
+
 
 # SPELLING ERRORS IN URLS e.g. "blue" news
 # Quake-1_08_2.sit
