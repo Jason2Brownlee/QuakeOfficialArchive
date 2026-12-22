@@ -28,7 +28,10 @@ http://www.simtel.net/pub/simtelnet/win95/font/steve.zip
 https://ftp.idtech.space/fileplanet/planetquake/thehuge/steve.zip
 https://ftp.idtech.space/fileplanet/simulation/thesims/skins/Steve.zip
 https://ftp.idtech.space/idgames2/demos/contest/skillz/steve.zip
+https://ftp.zx.net.nz/pub/archive/ftp.gamers.org/pub/games/idgames2/planetquake/thehuge/steve.zip
+https://ftp.zx.net.nz/pub/archive/ftp.gamers.org/pub/games/quake/planetquake/thehuge/steve.zip
 https://ftp.zx.net.nz/pub/archive/ftp.gamers.org/pub/idgames2/planetquake/thehuge/steve.zip
+https://ftp.zx.net.nz/pub/archive/ftp.gamers.org/pub/mirrors/ftp.planetquake.com/thehuge/steve.zip
 https://ftpmirror.infania.net/pub/PlanetQuake/thehuge/steve.zip
 https://ftpmirror.infania.net/pub/idgames2/demos/contest/skillz/steve.zip
 https://www.gamers.org/pub/games/idgames2/demos/contest/skillz/steve.zip
